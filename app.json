@@ -1,0 +1,45 @@
+{
+ "version": "2.11.0",
+ "files": {
+  "icon-192.png": [
+   20342,
+   "fbacc919d1c18a01b03ad919c299aff1af5c5a97e44242699fed33be7f0d8745"
+  ],
+  "icon-512.png": [
+   53795,
+   "90aafff8123f90fa34b873bec384008ba39e19eebef35b118069d67d448659d4"
+  ],
+  "index.html": [
+   6115064,
+   "a004655302fe82e7650f86349b025291d517b4c19980ce5a491d76dc9e982b2d"
+  ],
+  "manifest.webmanifest": [
+   501,
+   "bf507b01b0b93f86a050eed1e19450ae1eda9033534c778f126c873205d74d98"
+  ],
+  "privacy.html": [
+   2767,
+   "44951538e8a265e7f51d55423fe249b1b579dbb75f8c683d04f51e1acacb7d5a"
+  ],
+  "version.json": [
+   21,
+   "cc00678587ac30ae0fded73e5680adf6788ed3ae50d7554f34d612e18bbff627"
+  ],
+  "py/pyodide-lock.json": [
+   119077,
+   "5dc2fc119108bc148c7457dc86e7675b5c87e1cafd420b9c34c1eaef7b36c010"
+  ],
+  "py/pyodide.asm.mjs": [
+   1250259,
+   "22514b8be6980e28a02c8b1d6387ce8dfe666fc4edf8d547cff5dce29ff4d972"
+  ],
+  "py/pyodide.asm.wasm": [
+   9597892,
+   "e14d49ceca9b4a0e274ea918f3a898de2d3880b6e5573a6cfe1a2267ecc70329"
+  ],
+  "py/pyodide.mjs": [
+   17758,
+   "1bb8cc14f9405aaa7cd4e00c12edd0a8539de9cc026618d6ee5a9663f367dc70"
+  ]
+ }
+}
