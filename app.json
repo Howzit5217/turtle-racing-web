@@ -1,5 +1,5 @@
 {
- "version": "2.14.0",
+ "version": "2.15.0",
  "files": {
   "icon-192.png": [
    20342,
@@ -10,8 +10,8 @@
    "90aafff8123f90fa34b873bec384008ba39e19eebef35b118069d67d448659d4"
   ],
   "index.html": [
-   6190395,
-   "fa9e4bb0e3a5d2d917adef774c65e3827b19aa2930962e35401093d5d7a7f0f2"
+   6237627,
+   "88c92d5e1d5fbb56644d10f0fd22341bf1e2796ee97dea311cfe8dec1886baea"
   ],
   "manifest.webmanifest": [
    501,
@@ -23,7 +23,7 @@
   ],
   "version.json": [
    22,
-   "0c0edaa9d12547556374b9d9e37156c0ff729baf983b1643ac74a3a57dbeebed"
+   "9b8549a9986dfd07fbd29c6ad27fa3051130eff34830bc1555b663c419127aa0"
   ],
   "py/pyodide-lock.json": [
    119077,
@@ -40,6 +40,354 @@
   "py/pyodide.mjs": [
    17758,
    "1bb8cc14f9405aaa7cd4e00c12edd0a8539de9cc026618d6ee5a9663f367dc70"
+  ],
+  "sky/abyss-trench-land.webp": [
+   68860,
+   "5932f9927b8027d2a8b82a3a0a5633a5ed3350c36866549aa53f2b38effe6fd4"
+  ],
+  "sky/autumn-ridge-air.webp": [
+   164318,
+   "954b0039abab92d72bd54b67b3c779b1ce678e2eab423330e36d84690efcab0d"
+  ],
+  "sky/autumn-ridge-land.webp": [
+   163344,
+   "f2b558c0488ec4868dd2dd92c8db72c21d9a3ad46e165a9b451e7e540d8e441c"
+  ],
+  "sky/big-top-air.webp": [
+   91722,
+   "8beb07b968c9ca5b57b04b6c201166f541261dcd58efa58d886f63250fcb1d5c"
+  ],
+  "sky/big-top-land.webp": [
+   147324,
+   "166279e599aefe942ed7a79d7f4a34c789b44f4f3deaf1809f3acadaea5376ff"
+  ],
+  "sky/candy-commons-air.webp": [
+   69204,
+   "9a613fe4340db6bd544daa63649eb549a8b588a3c89e15be6e338089c348e98e"
+  ],
+  "sky/candy-commons-land.webp": [
+   143972,
+   "72c850dfb04faf855cfe1645e3e69f545d2535d211f2b90a1f6306f6d2cae83c"
+  ],
+  "sky/cinderkeep-air.webp": [
+   135798,
+   "f1e2837decb2b6095cc74e8467adf141967c8507ada42bafba2964df4b3d9602"
+  ],
+  "sky/cinderkeep-land.webp": [
+   72392,
+   "e587a595b48c3ead317c60fd968730307b50d1fc2b331923dc96dde31d44232d"
+  ],
+  "sky/cirrus-heights-air.webp": [
+   99404,
+   "d8aeea6b26d846cc3d18f3e4baee118f56af1c9c3cb130981a5b3d14a944267a"
+  ],
+  "sky/cirrus-heights-down.webp": [
+   75088,
+   "764a246c1c2165a9fdc533521adb074a18dd43586912e4cf917bf5bf580d0316"
+  ],
+  "sky/cirrus-heights-land.webp": [
+   42816,
+   "5f66a63d897e4d4870d0c605dccbea67fd6e3993c6fd08761add1afaa7f45223"
+  ],
+  "sky/clockwork-tower-land.webp": [
+   65436,
+   "53febb0a62b5e7fcd5c202c85c92d9386fe53bf80dc616e6681cf866a7d8d265"
+  ],
+  "sky/comet-trail-air.webp": [
+   92820,
+   "6e5a5e28ef8a14df98b451225ee9c2884ee4c9f218dad7137b56a7e70d1c0e8c"
+  ],
+  "sky/comet-trail-down.webp": [
+   82322,
+   "4ac835962ae8954346f200d831de196de95ef5ff7e38429503a45a7e9c0a245f"
+  ],
+  "sky/comet-trail-land.webp": [
+   36236,
+   "3d5cc21906f414870ebb0a8b0a66d08b0082ddb31c782d42d454319445741b8f"
+  ],
+  "sky/copper-gorge-air.webp": [
+   67800,
+   "a1dc194a239fc341bc5400c596b1c5ca77d691a6c0fe485eb1605028ffc0a4f5"
+  ],
+  "sky/copper-gorge-land.webp": [
+   96136,
+   "a63b9b950b6e45dcab44ea2b55bae97bec0bc22fa2de4f7f36bd4d65c757eddc"
+  ],
+  "sky/coral-gardens-land.webp": [
+   150224,
+   "7f93637223f1495bcecc1e9d7192024bf19df03e9d5953d7e1816445fca8170f"
+  ],
+  "sky/crystal-deep-air.webp": [
+   68072,
+   "d6d4cd917af098c7705ea389c0a86b7e3215c26ed8c1419b6e2325d6f0932f8a"
+  ],
+  "sky/crystal-deep-land.webp": [
+   88070,
+   "1dd44b2ba7f4916243373ed1dfbcf4132afe8cbeb2b6fa99e332a128b54c784a"
+  ],
+  "sky/doodle-desk-air.webp": [
+   28622,
+   "d620e2eac6c27ade5463bd740a085929578428a9974fd23dc6ca45e8b756284d"
+  ],
+  "sky/doodle-desk-land.webp": [
+   69648,
+   "090cde037bd8b95ad801f187ede9b6a89585fea44d471495ec282f54b09f2e56"
+  ],
+  "sky/downtown-dash-air.webp": [
+   166804,
+   "943f2ecafe5a47808958b3428d35e60a4bbfcf29bbd833e1a20b51c74f6ea1a5"
+  ],
+  "sky/downtown-dash-land.webp": [
+   129888,
+   "33f39e6254a24292f667e11808598728cf5e59c823d0662ca77d5f9dc7a1fa08"
+  ],
+  "sky/dune-canyon-air.webp": [
+   55710,
+   "4617d66f041fa6a412247851221d2620c994c6a4b59fd0d3c8fd4162e39bcbd6"
+  ],
+  "sky/dune-canyon-land.webp": [
+   71968,
+   "aa0101fd85c92175740fa8940c69841127406731bba91730dca90465d33bd17c"
+  ],
+  "sky/flooded-foundry-land.webp": [
+   70116,
+   "a5cb6c2e00c8e1dd1089a24e0350ebdc717f537a9cf342f4236548d60d9f1894"
+  ],
+  "sky/frostbite-peak-air.webp": [
+   70192,
+   "a983bc366ecc1e3aa6407a61dba68983a8d65a8ce092e3cbc7d5a48749a5d759"
+  ],
+  "sky/frostbite-peak-land.webp": [
+   167296,
+   "600199817618ac1b39ed154cbdd15fb9ccafdfda4aa96625f221851d02d7d9d0"
+  ],
+  "sky/full-tilt-land.webp": [
+   85138,
+   "e6de029898e9ee51fa6dd8e806d9fc49e9ba0996fa0ccafebbcec39e33acf5a7"
+  ],
+  "sky/funfair-pier-air.webp": [
+   295238,
+   "749fde7f81ce90b3280bba2db44264649343854418454e87a9a563c493c48f68"
+  ],
+  "sky/funfair-pier-land.webp": [
+   73502,
+   "a9d8fbf2d0195099d73763a4173d56d75767afb6faddf38f7c25a5ff08a071b1"
+  ],
+  "sky/geyser-basin-air.webp": [
+   298894,
+   "42009f6694acd95e67b2c0e6a9f4a39ca45fac7ea0d0f32d23b62d275bc27bd2"
+  ],
+  "sky/geyser-basin-land.webp": [
+   73400,
+   "8082d22b2f612299c13bface551436ec123fe527ba330f21663e2653ac55abdd"
+  ],
+  "sky/harbor-lights-air.webp": [
+   316064,
+   "e77023e2946f586aa62dc06f4ab61d67e3b8b8457afe596f47e09669b17a014b"
+  ],
+  "sky/harbor-lights-land.webp": [
+   61918,
+   "75f82fac68bfc013406b59e12c2c5fa030f8c735d4232e1b7f91073a8fc89076"
+  ],
+  "sky/hole-in-one-land.webp": [
+   80656,
+   "254c2732e02a7f9cc2ae1ba7f24671adfd2ff40d7e677e14ca4dc552f7614592"
+  ],
+  "sky/hollow-manor-air.webp": [
+   119298,
+   "d5b263d5872a18e590d701e6540a7321c8fa99be60fb1b3215160c821941d8e8"
+  ],
+  "sky/hollow-manor-land.webp": [
+   91586,
+   "c4d65af7a49eeee5f029a0f349ce6f08383bdb399551ade66c20ee82932e0b1a"
+  ],
+  "sky/mad-lab-land.webp": [
+   62784,
+   "78c5516b01f70d44b6e686e6c71d4b3bc7c94d96226ffdc1659104f07cf26297"
+  ],
+  "sky/marble-run-land.webp": [
+   87198,
+   "356bbee3ec6c94668d85a1217ba07308f725a5070d20f5e3d13258f846a1fb50"
+  ],
+  "sky/moon-base-air.webp": [
+   27484,
+   "8c9c09fb7781e9cb22e8613b7640f458d0fe2c7bec9f532ebe34debea7149857"
+  ],
+  "sky/moon-base-land.webp": [
+   89208,
+   "9384bb462b605dbd452d58c9c674d71da748b4812421a419f9da47b50e3ae33e"
+  ],
+  "sky/moonlit-marsh-air.webp": [
+   345012,
+   "849d5d060180e96b789bd193559fde0bb9057842f15fc68dbe4fe0d4d3a72502"
+  ],
+  "sky/moonlit-marsh-land.webp": [
+   166232,
+   "1e137c06451083af2b15f8018a342927ea83a5d4fc36b7a303605a1f8a3c928d"
+  ],
+  "sky/motherboard-land.webp": [
+   87778,
+   "952307873560ad18e4030f492488753102c5c71453b271661ff2bf7c53ff3326"
+  ],
+  "sky/mushroom-grotto-air.webp": [
+   51318,
+   "97f9df5024b0f0ca1d3b504ceb27c2be154e8d9f0b7dd3afa4b4222d8bb92e3c"
+  ],
+  "sky/mushroom-grotto-land.webp": [
+   163770,
+   "102f50ee5934d512ef5dfbcb39778fbdd2f609e340f209925fb86ec7775d8452"
+  ],
+  "sky/neon-nights-air.webp": [
+   291462,
+   "90c45a2df7be6a88a08cfde7cb727d9f2b2d4374c5b068b89fc1b2c08ed0ad4b"
+  ],
+  "sky/neon-nights-land.webp": [
+   151122,
+   "4da04a7795e1f94f312ce720531e75ec2ce5cdf8b8fbf95566336d2b46d646fb"
+  ],
+  "sky/pebble-pond-air.webp": [
+   68396,
+   "10394c1fa1026670cc3e4a1618b19b8726d60a56a005e80549c254c4c8493124"
+  ],
+  "sky/pebble-pond-land.webp": [
+   115476,
+   "64933b34c39110ffd3f7dcf2262144c0f0db922afabd6ee12d0f8cdc41fc2d56"
+  ],
+  "sky/prism-orbit-air.webp": [
+   67064,
+   "18f08d1a95f2ca2525a21208de4537c14c4b4c9e6c5b287c7354fdf60775e17c"
+  ],
+  "sky/prism-orbit-down.webp": [
+   98298,
+   "fbd356190238a8a9eb67bb2adad86a9dfb930d2ec9127d1105ad8e9d73f35a2b"
+  ],
+  "sky/rapids-run-air.webp": [
+   63934,
+   "c8cd8045a41d21f51c877eaa7f2c444c22e860681d838c5447cc9d015ec9163e"
+  ],
+  "sky/rapids-run-land.webp": [
+   166294,
+   "962ae6f6eebbebb9ab6ea70dcbcebc5131798dd2b5f9c29284fee667db390a26"
+  ],
+  "sky/signal-junction-air.webp": [
+   363828,
+   "5d8f5a89e5e3804707978b0b8d2590f2f797d27562c2b08d2ea0be827ebc532d"
+  ],
+  "sky/signal-junction-land.webp": [
+   95092,
+   "d0597cd9e45ef431dac2eb9e95624a7a93cdb293d264198bd3c42811c9943374"
+  ],
+  "sky/sky-high-air.webp": [
+   83032,
+   "ccdcd008cf0864d0c084e9f2b460c1334bd80fe1dbc1da49ce011161eb33df58"
+  ],
+  "sky/sky-high-down.webp": [
+   49796,
+   "4fd2e5f40e7ff5ef9ed49cfa67e9b029f47f9644bb53be56f71c96010c172d5e"
+  ],
+  "sky/sky-high-land.webp": [
+   133340,
+   "e94069bce6cdfad1590a55f16feaad2e638182e61dcfd3ccab8752b7af036df6"
+  ],
+  "sky/snack-attack-air.webp": [
+   28724,
+   "262c3e4e400f6558c0eac59c7179ff57df973b92adeac12a0d633c56dfd61c3b"
+  ],
+  "sky/snack-attack-land.webp": [
+   82608,
+   "2cab5103796ca20869918466e5327113f6bb523fa8b20ddc5019c65e5ff0d11a"
+  ],
+  "sky/snow-globe-air.webp": [
+   31458,
+   "b0fb816eb4fef2fa92156f87a73ad480358da3a10d0f8667331cc88b54b8dc6e"
+  ],
+  "sky/snow-globe-land.webp": [
+   78910,
+   "67fdccfad481225123a416b7ea45994b997f3d002612786a90e3ac2f8aaff795"
+  ],
+  "sky/splash-zone-air.webp": [
+   60280,
+   "1dc6b2359cfd1a3bceed8e343d15f72b4c2ea3937ac5623381ccd0c972c37433"
+  ],
+  "sky/splash-zone-land.webp": [
+   191618,
+   "51c22c4c4b83d5cae4a29a006fcaac4cf3feb358dd6c4abc1c8ef65bb44b1b77"
+  ],
+  "sky/stonefall-pass-air.webp": [
+   84920,
+   "9e91ef17752fd5ae592d1d9801e42c35a148e9159be2286af1bdb053250e3654"
+  ],
+  "sky/stonefall-pass-land.webp": [
+   131084,
+   "f3f15f083284c44f2f05c21687e65cb43af5e39ea0c21da0e4bc260939c4a6b1"
+  ],
+  "sky/storm-armada-air.webp": [
+   85982,
+   "efb4888ac7aac93328c4cf4a2fbb223b6eaca9efd88d83c46830cc072e1692b9"
+  ],
+  "sky/storm-armada-land.webp": [
+   46820,
+   "a8233d85f53a40611963879df27723f9856661f3c073ac000192873209e88498"
+  ],
+  "sky/sunken-city-land.webp": [
+   60830,
+   "1902f8ccad0fd7e8f7b80017ebb841d9f4676a642a84f6bdd5a3781642e2b0f1"
+  ],
+  "sky/tea-garden-air.webp": [
+   246062,
+   "8bc14b5535b1d6e05556f2feeca6b91a376ec03e8f2c961cc6bc73fe57b7e60a"
+  ],
+  "sky/tea-garden-land.webp": [
+   98492,
+   "6cf69ea51a822f7a39c06ef37699d312649652e04ef707f9d16bf291bd612f1a"
+  ],
+  "sky/thunder-peak-air.webp": [
+   94626,
+   "0830aed9670ae76a7c26e4c5661e82483a9311a28dea638238ce302eed02f94c"
+  ],
+  "sky/thunder-peak-land.webp": [
+   122872,
+   "2d4482e9ef05ff4b24d03985cba5d576629b47bb10d9c66e1917a1ec1fbf4743"
+  ],
+  "sky/tidepool-bay-air.webp": [
+   75170,
+   "8fdc8fc8600741eec2b119b4d981d130baa1b7636041452ef87591bf223242a2"
+  ],
+  "sky/tidepool-bay-land.webp": [
+   34110,
+   "f607fceb72364438d911254dcddf19d32b3cf4a529d74d9bede4d943f5fdaccf"
+  ],
+  "sky/toybox-attic-land.webp": [
+   59344,
+   "7e3c3bd97c24cc4dc77fb1d451993edb8191a64c88cd32f2e55829be6fca344b"
+  ],
+  "sky/twister-air.webp": [
+   70580,
+   "15a208505f938eb86ee723102102d3a6a52091e86e4d729359e2baf50f77d9d9"
+  ],
+  "sky/twister-land.webp": [
+   66884,
+   "4dc713eac7acd1686fc742730a7436ef635d41f34a75c78f9aaa4dd70c612dc8"
+  ],
+  "sky/vinewild-jungle-air.webp": [
+   44954,
+   "b6e51a066b333704afc4e049d79f151d35e8e74c3ce7d0fbeea617b4058445fc"
+  ],
+  "sky/vinewild-jungle-land.webp": [
+   140996,
+   "cba7c6c698131f630acb69fd4105670c791e09ff8e6faf6887973d2be9a22550"
+  ],
+  "sky/vinyl-spin-land.webp": [
+   67484,
+   "1546c32234cffa4c4517f9420ba4cf027d38b3527b7ffd4fb597768f1950d9ee"
+  ],
+  "sky/whale-of-a-time-air.webp": [
+   68964,
+   "ea491fdfe29593a22ffadaed749ab80125b05f4f160a3d72568137423c9ffccc"
+  ],
+  "sky/whale-of-a-time-land.webp": [
+   29148,
+   "d4f4a0b0d5062865ed8d5dc2ffda3520af263a2b1554c52b5a165455ee06cb61"
   ]
  }
 }
