@@ -1,5 +1,5 @@
 {
- "version": "2.15.1",
+ "version": "2.15.3",
  "files": {
   "icon-192.png": [
    20342,
@@ -10,8 +10,8 @@
    "90aafff8123f90fa34b873bec384008ba39e19eebef35b118069d67d448659d4"
   ],
   "index.html": [
-   6235699,
-   "42379bbb3031ccd263fd5b7f775e0cce7dafcda59afaaf2d20ea535c81ef027f"
+   6312380,
+   "ddb7f9dfc5c6d52691bbe302fe96d7e119a0bae95e44d703c2fa25f5ce84f664"
   ],
   "manifest.webmanifest": [
    501,
