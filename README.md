@@ -18,6 +18,10 @@ keeps your whole career. Race at 50cc, 100cc or 150cc, and on four courses bounc
 the water from one toadstool, lily pad or sweet to the next for a big shortcut, if you can.
 It plays on a computer or on a phone or tablet.
 
+New in 3.0.0: couch co-op for two to four on one computer, in split screen, each with a controller or keys of their own
+(PlayStation, Xbox, Switch and more, with lights and rumble where the controller has them); an orchestra playing every
+song; open country to cut across, and a map that lights up the route you take.
+
 **Computer versions** (also the download tile on the title screen). Their rooms find friends on the same Wi-Fi with
 no internet needed, and they update themselves when a new version is out. The first time you host or join a room,
 let it through the firewall (a Mac asks to find devices on your local network: allow it).
@@ -37,12 +41,13 @@ iPad, Share, then Add to Home Screen in Safari.
 | Key | What it does |
 | --- | --- |
 | Mouse | Click any button, or your item to use it |
-| Arrows or WASD | Steer and brake (your turtle goes by itself); under water Up and Down swim |
+| Arrows or WASD | Steer and brake (your turtle goes by itself, or turn AUTO ACCELERATE off in Settings and hold Up); under water Up and Down swim |
 | Shift | Hold with an arrow to drift, let go for a boost; in the air, with Left or Right a barrel roll, with Up or Down a front or back flip (land it for a big boost) |
 | Space | Use your item |
-| C | Change the camera |
+| C | Look behind you; on the turtle and wardrobe screens, all the stats |
 | Esc or P | Pause, with every setting |
 | F11, M | Full screen, sound |
+| Controllers | Plug in or pair up to four; every key can be changed in Settings |
 | On a touch screen | Drag left and right to steer (all the way to drift), flick up to use your item (down to throw it back), tap to hop (in the air, drag far up or down to flip), tap the buttons for the rest |
 
 Privacy: https://howzitstudio.com/turtleracing/privacy.html (questions go to this repository's Issues page).

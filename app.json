@@ -1,5 +1,5 @@
 {
- "version": "2.15.4",
+ "version": "3.0.0",
  "files": {
   "icon-192.png": [
    20342,
@@ -10,8 +10,8 @@
    "90aafff8123f90fa34b873bec384008ba39e19eebef35b118069d67d448659d4"
   ],
   "index.html": [
-   6360430,
-   "06a3e7882fba8d3ec34fad072db69bdc6367da74bd29c3d0eb38cec085d6314e"
+   6984322,
+   "07e99b174198df24928a521b1538198f0d0c96226196539f73b3e3a05f5c635c"
   ],
   "manifest.webmanifest": [
    501,
@@ -22,8 +22,8 @@
    "44951538e8a265e7f51d55423fe249b1b579dbb75f8c683d04f51e1acacb7d5a"
   ],
   "version.json": [
-   22,
-   "c97c578f78669dd2b278787fa930a9f95262566b531afe34115662e14b5bb52e"
+   20,
+   "2f4f3cc1eec4b972acc6eb2d9abd7709c023e6a540c6fed01fc768d4087db209"
   ],
   "py/pyodide-lock.json": [
    119077,
@@ -274,8 +274,8 @@
    "5d8f5a89e5e3804707978b0b8d2590f2f797d27562c2b08d2ea0be827ebc532d"
   ],
   "sky/signal-junction-land.webp": [
-   95092,
-   "d0597cd9e45ef431dac2eb9e95624a7a93cdb293d264198bd3c42811c9943374"
+   76930,
+   "05149839a839bd491d77a227fcd88bdd7fe94723630fa61ebd1f0ad8d323b47a"
   ],
   "sky/sky-high-air.webp": [
    83032,
