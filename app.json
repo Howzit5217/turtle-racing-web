@@ -1,5 +1,5 @@
 {
- "version": "3.0.0",
+ "version": "3.0.1",
  "files": {
   "icon-192.png": [
    20342,
@@ -10,8 +10,8 @@
    "90aafff8123f90fa34b873bec384008ba39e19eebef35b118069d67d448659d4"
   ],
   "index.html": [
-   6984322,
-   "07e99b174198df24928a521b1538198f0d0c96226196539f73b3e3a05f5c635c"
+   6997620,
+   "6b29b767970078433f34a707abaf2b573a887aa23c6be641476d78ce52b7a7e4"
   ],
   "manifest.webmanifest": [
    501,
@@ -23,7 +23,7 @@
   ],
   "version.json": [
    20,
-   "2f4f3cc1eec4b972acc6eb2d9abd7709c023e6a540c6fed01fc768d4087db209"
+   "1f08612c23d8ced6717fa83682403f496ddeba3f227b3afa43521facfb42f2ef"
   ],
   "py/pyodide-lock.json": [
    119077,
@@ -58,8 +58,8 @@
    "8beb07b968c9ca5b57b04b6c201166f541261dcd58efa58d886f63250fcb1d5c"
   ],
   "sky/big-top-land.webp": [
-   147324,
-   "166279e599aefe942ed7a79d7f4a34c789b44f4f3deaf1809f3acadaea5376ff"
+   331832,
+   "78e5747bc40261628289c3efde800a5e3c8669d6b0ffc17cc531d61c86b94b73"
   ],
   "sky/candy-commons-air.webp": [
    69204,

@@ -22,6 +22,10 @@ New in 3.0.0: couch co-op for two to four on one computer, in split screen, each
 (PlayStation, Xbox, Switch and more, with lights and rumble where the controller has them); an orchestra playing every
 song; open country to cut across, and a map that lights up the route you take.
 
+New in 3.0.1: races with the course overview start again (3.0.0 could stop there), off-road shortcuts are easy to drive
+through and back onto the road, every item has a sound of its own, every course a song of its own to look round to, Tab
+reaches every button, and Big Top has an audience of turtles.
+
 **Computer versions** (also the download tile on the title screen). Their rooms find friends on the same Wi-Fi with
 no internet needed, and they update themselves when a new version is out. The first time you host or join a room,
 let it through the firewall (a Mac asks to find devices on your local network: allow it).
