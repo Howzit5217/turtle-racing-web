@@ -38,6 +38,9 @@ New in 3.1.0: a Howzit account, for those who want one, keeps your progress, nam
 
 New in 3.1.1: the computer versions are ready to connect to a Howzit account by themselves, without a code to type.
 
+New in 3.1.2: the game runs properly on a Mac, an iPhone or an iPad with Safari 27.2 (it could stop or stand still there), and
+it opens on computers whose graphics card keeps giving up.
+
 **Computer versions** (also the download tile on the title screen). Their rooms find friends on the same Wi-Fi with
 no internet needed, and they update themselves when a new version is out. The first time you host or join a room,
 let it through the firewall (a Mac asks to find devices on your local network: allow it).
