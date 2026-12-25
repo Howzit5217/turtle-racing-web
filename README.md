@@ -44,6 +44,8 @@ it opens on computers whose graphics card keeps giving up.
 New in 3.1.3: a Mac whose graphics fail the moment the game starts no longer stays on the loading picture; the game draws
 itself another way there.
 
+New in 3.1.4: the Mac version opens its window at once (it could take over half a minute).
+
 **Computer versions** (also the download tile on the title screen). Their rooms find friends on the same Wi-Fi with
 no internet needed, and they update themselves when a new version is out. The first time you host or join a room,
 let it through the firewall (a Mac asks to find devices on your local network: allow it).
