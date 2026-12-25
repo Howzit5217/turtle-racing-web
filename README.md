@@ -46,6 +46,10 @@ itself another way there.
 
 New in 3.1.4: the Mac version opens its window at once (it could take over half a minute).
 
+New in 3.2.0: the music player's songs are found by hearing them in the game: race on a course and its song is yours to
+play.  The list shows the ones still to be found, and how to find them; whoever has played before keeps what they have
+heard.  Behind the menus are the first cup's courses, and every course you have raced.
+
 **Computer versions** (also the download tile on the title screen). Their rooms find friends on the same Wi-Fi with
 no internet needed, and they update themselves when a new version is out. The first time you host or join a room,
 let it through the firewall (a Mac asks to find devices on your local network: allow it).
