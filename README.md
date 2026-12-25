@@ -26,6 +26,11 @@ New in 3.0.1: races with the course overview start again (3.0.0 could stop there
 through and back onto the road, every item has a sound of its own, every course a song of its own to look round to, Tab
 reaches every button, and Big Top has an audience of turtles.
 
+New in 3.0.2: every one of the forty-eight courses has an obstacle found nowhere else (pinball flippers, gophers, dust
+devils, a taxi, a wave down the road ...), some roads are worn through to the dirt, the long straights have more to do,
+there is a daily course, the game speaks seventeen more languages, every controller keeps buttons of its own and shows
+its own picture, and phones have a setting to stay cooler.
+
 **Computer versions** (also the download tile on the title screen). Their rooms find friends on the same Wi-Fi with
 no internet needed, and they update themselves when a new version is out. The first time you host or join a room,
 let it through the firewall (a Mac asks to find devices on your local network: allow it).
