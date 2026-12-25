@@ -1,5 +1,5 @@
 {
- "version": "3.0.3",
+ "version": "3.1.0",
  "files": {
   "icon-192.png": [
    21099,
@@ -10,20 +10,20 @@
    "966f2b7a145f5aee4344e7737d6cb2dff2df2dde77c316e8291f0beac6a95a5e"
   ],
   "index.html": [
-   7529653,
-   "2ff32b2a0af47fd76463811a6b9dd9b6f7d4e4465ce40023276ef4e26a04b2ea"
+   7570597,
+   "bf99b50c8899fd406ab87b20536c8f00b954546dc23862a1936328565dd3cbf3"
   ],
   "manifest.webmanifest": [
    501,
    "bf507b01b0b93f86a050eed1e19450ae1eda9033534c778f126c873205d74d98"
   ],
   "privacy.html": [
-   2767,
-   "44951538e8a265e7f51d55423fe249b1b579dbb75f8c683d04f51e1acacb7d5a"
+   4734,
+   "df44add7c337c1e2b6656b91ca788b7d010efbfc88a0d32a1c244cb2b173998b"
   ],
   "version.json": [
    20,
-   "7634af134b4fc61f3b7ba9f95417b644a6483fbb09aa663a7951b19be23af687"
+   "4247db9cdc4bfc5a6b84a26eea0113facdf8a05a771f269c4eada3878c05c43c"
   ],
   "py/pyodide-lock.json": [
    119077,
