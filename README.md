@@ -36,6 +36,8 @@ New in 3.0.3: World Times opens on courses nobody has set a time on yet, and wit
 New in 3.1.0: a Howzit account, for those who want one, keeps your progress, name and picture the same on every device
 (everything still plays without one), and playing wins icons, backgrounds and borders for that picture.
 
+New in 3.1.1: the computer versions are ready to connect to a Howzit account by themselves, without a code to type.
+
 **Computer versions** (also the download tile on the title screen). Their rooms find friends on the same Wi-Fi with
 no internet needed, and they update themselves when a new version is out. The first time you host or join a room,
 let it through the firewall (a Mac asks to find devices on your local network: allow it).
