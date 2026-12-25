@@ -31,6 +31,8 @@ devils, a taxi, a wave down the road ...), some roads are worn through to the di
 there is a daily course, the game speaks seventeen more languages, every controller keeps buttons of its own and shows
 its own picture, and phones have a setting to stay cooler.
 
+New in 3.0.3: World Times opens on courses nobody has set a time on yet, and without internet.
+
 **Computer versions** (also the download tile on the title screen). Their rooms find friends on the same Wi-Fi with
 no internet needed, and they update themselves when a new version is out. The first time you host or join a room,
 let it through the firewall (a Mac asks to find devices on your local network: allow it).
