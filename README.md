@@ -54,6 +54,9 @@ New in 3.2.1: the game starts much sooner and its loading picture no longer stan
 screen is there at once with all its detail after a race, many courses' own obstacles have a new look, and the road
 behind you stays whole in a loop.
 
+New in 3.2.2: much less work for every picture on a phone, so it stays cooler and races run smoothly, an even pace when
+a phone does get warm, and a sharp background there (DISTANCE BLUR in the settings brings the old look back).
+
 **Computer versions** (also the download tile on the title screen). Their rooms find friends on the same Wi-Fi with
 no internet needed, and they update themselves when a new version is out. The first time you host or join a room,
 let it through the firewall (a Mac asks to find devices on your local network: allow it).
