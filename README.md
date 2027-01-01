@@ -23,7 +23,7 @@ New in 3.0.0: couch co-op for two to four on one computer, in split screen, each
 song; open country to cut across, and a map that lights up the route you take.
 
 New in 3.0.1: races with the course overview start again (3.0.0 could stop there), off-road shortcuts are easy to drive
-through and back onto the road, every item has a sound of its own, every course a song of its own to look round to, Tab
+through and back onto the road, every item has a sound of its own, every course a song of its own to look around to, Tab
 reaches every button, and Big Top has an audience of turtles.
 
 New in 3.0.2: every one of the forty-eight courses has an obstacle found nowhere else (pinball flippers, gophers, dust
